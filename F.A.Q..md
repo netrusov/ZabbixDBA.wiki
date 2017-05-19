@@ -1,0 +1,2 @@
+* **I see the following error in Zabbix: `"Received value [10,11353] is not suitable for value type [Numeric (float)]"`. What should I do?**
+* Set `NLS_LANG` environment variable to `AMERICAN_AMERICA.AL32UTF8` and restart ZabbixDBA
