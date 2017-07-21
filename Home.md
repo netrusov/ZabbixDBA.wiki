@@ -6,7 +6,7 @@
 
 # ASCIIcasts
 
-- [Lesson #0: Installing Perl, Perlbrew, and CPANM](https://github.com/anetrusov/ZabbixDBA/wiki/Lesson-%230:-Installing-Perl,-Perlbrew,-and-CPANM-(ASCIIcast))
+- [Lesson #0: Installing Perl, Perlbrew, and CPANM](https://github.com/anetrusov/ZabbixDBA/wiki/Lesson-%230:-Installing-Perl,-Perlbrew,-and-CPANM)
 
 ---
 
