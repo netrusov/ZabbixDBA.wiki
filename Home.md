@@ -10,5 +10,12 @@
 
 ---
 
+# Notes
+
+- [Configuration file](https://github.com/anetrusov/ZabbixDBA/wiki/Configuration-file)
+- [Discovery rules](https://github.com/anetrusov/ZabbixDBA/wiki/Discovery-rules)
+
+---
+
 ## Contributors
 - [@paidem](https://github.com/paidem) (Pavel Paidem)
