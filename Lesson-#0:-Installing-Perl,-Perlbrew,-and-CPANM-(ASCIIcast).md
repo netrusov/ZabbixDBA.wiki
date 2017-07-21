@@ -1,11 +1,11 @@
 Preferred way to manage Perl packages is to use Perlbrew. See https://perlbrew.pl/ for more details.
 
 1. Install dependencies
-  - Ubuntu
-    ```shell
-    sudo apt update
-    sudo apt install --no-install-recommends curl perl bzip2 unzip gcc cpp make
-    ```
+    - Ubuntu
+        ```shell
+        sudo apt update
+        sudo apt install --no-install-recommends curl perl bzip2 unzip gcc cpp make
+        ```
 
 **NOTE**: I prefer creating dedicated user (which will be used to run ZabbixDBA later) and installing everything to its home directory (so you can remove everything painless). Below steps are performed under `zdba` user.
 
