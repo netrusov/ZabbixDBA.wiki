@@ -28,12 +28,12 @@ perlbrew install perl-5.26.0
 ```
 You'll find it in `~/perl5/perlbrew/perls/perl-5.26.0` after installation.
 
-Switch to an installation and set it as default
+4. Switch to an installation and set it as default
 ```shell
 perlbrew switch perl-5.26.0
 ```
 
-4. Install [cpanm](http://cpanmin.us/)
+5. Install [cpanm](http://cpanmin.us/)
 ```shell
 perlbrew install-cpanm
 ```
