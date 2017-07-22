@@ -49,6 +49,15 @@ zabbix => {
 }
 ```
 
+If you have multiple Zabbix Proxies then you can define `zabbix` section as an array and write down all of them
+```perl
+zabbix => [
+    { host => '192.168.1.100' },
+    { host => '192.168.1.101' },
+    { host => '192.168.1.102' },
+]
+```
+
 ### daemon
 
 At `daemon` section you specify:
